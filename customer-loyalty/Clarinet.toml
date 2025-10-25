@@ -1,0 +1,11 @@
+[project]
+name = "customer-loyalty"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.punch-card]
+path = "contracts/punch-card.clar"
+depends_on = []
